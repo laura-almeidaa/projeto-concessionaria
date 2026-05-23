@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Gestor de Frota - Concessionária Digital</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+  <div class="logo-area">
+    <img src="img/26cfd338-2803-4664-a72b-c7b2aa54652c.png" class="logo">
+
+    <div class="header-text">
+      <h1>Laura Motors</h1>
+      <p>Concessionária Digital • SENAI RP</p>
+    </div>
+  </div>
+</header>
+
+  <main>
+    <section class="formulario">
+      <h2>Cadastro de Veículos</h2>
+      <div class="input-group">
+        <label for="marca">Marca</label>
+        <input type="text" id="marca" onkeyup="atualizarPreview()" placeholder="Digite a marca">
+      </div>
+
+      <div class="input-group">
+        <label for="modelo">Modelo</label>
+        <input type="text" id="modelo" placeholder="Digite o modelo">
+      </div>
+
+      <div class="input-group">
+        <label for="ano">Ano</label>
+        <input type="number" id="ano" placeholder="Digite o ano">
+      </div>
+
+      <p class="preview-text">Preview da Marca: <span id="preview"></span></p>
+
+      <button onclick="fabricarCarro()">Fabricar Carro</button>
+    </section>
+
+    <section class="patio-container">
+      <h2>Pátio de Veículos</h2>
+      <div id="patio"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projeto acadêmico - SENAI Ribeirão Preto</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
